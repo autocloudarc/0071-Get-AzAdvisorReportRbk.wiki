@@ -1,6 +1,6 @@
-Welcome to the 0071-Get-AzAdvisorReportRbk wiki!
+# Welcome to the 0071-Get-AzAdvisorReportRbk wiki!
 
-# Get-Advisor Report Runbook
+## Get-Advisor Report Runbook
 
 ## Synopsis
 
