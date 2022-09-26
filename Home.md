@@ -27,6 +27,7 @@ The scrum master Emma Kraus assigns the project to her DevOps Engineer Akiko Ish
 ### Project 0071-Get-AzAdvisorReportRbk
 
 ### Target State
+[[https://github.com/autocloudarc/0071-Get-AzAdvisorReportRbk/blob/main/images/Get-AzAdvisorReportRbk.png|alt=advisor]]
 [Get-AzAdvisorReportRbk.png](/images/Get-AzAdvisorReportRbk.png "ALT TEXT")
 _Figure 01: Deployment Diagram_
 
