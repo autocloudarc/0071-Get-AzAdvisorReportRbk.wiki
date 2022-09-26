@@ -1,7 +1,5 @@
 Welcome to the 0071-Get-AzAdvisorReportRbk wiki!
 
-[[_TOC_]]
-
 # Get-Advisor Report Runbook
 
 ## Synopsis
