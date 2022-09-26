@@ -27,7 +27,7 @@ The scrum master Emma Kraus assigns the project to her DevOps Engineer Akiko Ish
 ### Project 0071-Get-AzAdvisorReportRbk
 
 ### Target State
-![Get-AzAdvisorReportRbk.png](../media/Get-AzAdvisorReportRbk.png)
+[Get-AzAdvisorReportRbk.png](/images/Get-AzAdvisorReportRbk.png "ALT TEXT")
 _Figure 01: Deployment Diagram_
 
 ## Process
