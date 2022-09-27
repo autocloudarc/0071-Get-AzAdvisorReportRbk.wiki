@@ -87,4 +87,4 @@ respectively.
 
 ## Summary
 
-The demonstration based on this outline of activities along with the deployment diagram as a visual aid, was effective in guiding the demonstration and the Fabrikam Cloud Solutions Architect, Ito made arrangements with the Adatum Client Success Manager Nicole, to have Akiko scheduled later in the month to guide Fabrika through the deployment. Ito also asked if the reporting can include a PowerBI report as well, but Emma suggested thats a feature that they will have to consdider for the next iteration or program increment.
+The demonstration based on this outline of activities along with the deployment diagram as a visual aid, was effective in guiding the demonstration and the Fabrikam Cloud Solutions Architect, Ito made arrangements with the Adatum Client Success Manager Nicole Thomas, to have Akiko scheduled later in the month to guide Fabrika through the deployment. Ito also asked if the reporting can include a PowerBI report as well, but Emma suggested thats a feature that they will have to consdider for the next iteration or program increment.
