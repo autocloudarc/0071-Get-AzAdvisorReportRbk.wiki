@@ -44,7 +44,7 @@ To prepare for the initial iteration review with Fabrikam, Akiko completes the s
 
 01: Install VS Code if required, or use existing integrated development environment.
 
-02: Install or update Git. This is for cloneing the public GitHub repo which contains this solution.
+02: Install or update Git. This is for cloning the public GitHub repo which contains this solution.
 
 03: This PowerShell runbook uses the PowerShell Core (version 7+) powershell engine.
 
