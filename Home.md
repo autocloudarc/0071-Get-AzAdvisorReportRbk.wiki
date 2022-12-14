@@ -1,10 +1,6 @@
 ## Welcome to the 0071-Get-AzAdvisorReportRbk wiki!
 
-### Disclaimers
-
-#### _Fictional Futuristic Stories_
-
-_The example companies, organizations, products, domain names, e-mail addresses, logos, people, places, and events depicted herein are fictitious. No association with any real company, organization, product, domain name, e-mail address, logo, person, places, or events is intended or should be inferred. Adapted from source:  [Disclaimer: Use of Fictitious Names (microsoft.com)](https://support.microsoft.com/en-us/topic/disclaimer-use-of-fictitious-names-945e77c3-2b98-4f03-9ea4-c2447ae1cb81)_
+_This wiki has moved to _
 
 ## Get-Advisor Report Runbook
 
